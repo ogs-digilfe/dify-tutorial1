@@ -31,8 +31,8 @@ docker compose version
 ### workspaceにコンテナを導入
 
 ```bash
-mkdir workspace-dify
-cd workspace-dify
+mkdir ~/workspace-dify
+cd ~/workspace-dify
 git clone https://github.com/langgenius/dify.git
 
 cd ~/workspace-dify/dify/docker
